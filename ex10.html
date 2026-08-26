@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 10</title>
+    <script>
+        function calcularMedia(nota1, nota2) {
+  return (nota1 + nota2) / 2
+}
+
+function verificarSituacao(media) {
+  if (media >= 6) {
+    return "aprovado"
+  } else {
+    return "reprovado"
+  }
+}
+
+let nota1 = 7.5
+let nota2 = 5.5
+let mediaAluno = calcularMedia(nota1, nota2)
+let situacaoFinal = verificarSituacao(mediaAluno)
+
+console.log('Média: {mediaAluno} - Situação: {situacaoFinal}')
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

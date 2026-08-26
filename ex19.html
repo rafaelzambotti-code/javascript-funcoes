@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 19</title>
+    <script>
+        const usuarioValido = "admin"
+const senhaValida = "12345"
+function executarLoginComLimite() {
+  let tentativas = [
+    { u: "admin", s: "0000" },
+    { u: "admin", s: "111" },
+    { u: "admin", s: "12345" }
+  ]
+  let acertou = false;
+  for (let i = 0; i < tentativas.length && i < 3; i++) {
+    let user = tentativas[i].u
+    let pass = tentativas[i].s
+    if (user === usuarioValido && pass === senhaValida) {
+      console.log("Login realizado com sucesso!")
+      acertou = true
+      break
+    } else {
+      console.log('Tentativa {i + 1} incorreta.')
+    }
+  }
+  if (!acertou) {
+    console.log("Acesso bloqueado!")
+  }
+}
+executarLoginComLimite()
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

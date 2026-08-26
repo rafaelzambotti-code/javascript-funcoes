@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 17</title>
+    <script>
+        let notas = [7.5, 4.0, 8.0, 5.5, 6.0, 9.5, 3.0, 6.5]
+
+function contarAprovados(listaNotas) {
+  let quantidadeAprovados = 0
+  for (let i = 0; i < listaNotas.length; i++) {
+    if (listaNotas[i] >= 6.0) {
+      quantidadeAprovados++
+    }
+  }
+  return quantidadeAprovados
+}
+
+let aprovadosTotal = contarAprovados(notas)
+console.log('Quantidade de alunos aprovados: {aprovadosTotal}')
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
